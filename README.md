@@ -82,4 +82,7 @@ MIT-0, in [LICENSE](LICENSE). Use the code however you like.
 
 ---
 
-Created by Rahul Ladumor / InfraTales
+Created by [Rahul Ladumor](https://rahulladumor.com) /
+[InfraTales](https://github.com/InfraTales). Related flagships:
+[agent-evals-ci](https://github.com/InfraTales/agent-evals-ci) ·
+[agentcore-mcp-gateway](https://github.com/InfraTales/agentcore-mcp-gateway)
